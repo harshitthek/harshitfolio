@@ -1,4 +1,4 @@
-import{r as f,j as o}from"./vendor-react-CvfwqxSD.js";import{c as nt}from"./vendor-J70bcrK3.js";import{p as F}from"./modal-github-bZ269LYm.js";import{S as m}from"./modal-dossier-BqaJeWZ0.js";const Ve={"~":{type:"dir",children:{"bio.txt":{type:"file",size:"1.8 KB",content:`=====================================================
+import{r as f,j as o}from"./vendor-react-CvfwqxSD.js";import{c as nt}from"./vendor-J70bcrK3.js";import{p as F}from"./modal-github-BdqeO4OJ.js";import{S as m}from"./modal-dossier-PLUGMsP4.js";const Ve={"~":{type:"dir",children:{"bio.txt":{type:"file",size:"1.8 KB",content:`=====================================================
 HARSHIT SHARMA // ARTIFICIAL INTELLIGENCE & SYSTEMS ENGINEER
 =====================================================
 Degree      : B.Tech in Artificial Intelligence & Machine Learning (Class of 2029)

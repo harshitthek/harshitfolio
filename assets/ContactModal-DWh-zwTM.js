@@ -1,4 +1,4 @@
-import{r as o,j as e}from"./vendor-react-CvfwqxSD.js";import{S as t}from"./modal-dossier-BqaJeWZ0.js";import"./vendor-J70bcrK3.js";function y({onClose:i}){const[a,l]=o.useState({name:"",email:"",message:""}),[h,r]=o.useState(!1),[p,n]=o.useState(!1),x=s=>{s.preventDefault();const c=(a.name||"").trim(),m=(a.email||"").trim(),d=(a.message||"").trim();if(!c||!m||!d)return;t.playSuccess(),r(!0);const u=encodeURIComponent(`Transmission from ${c} via Harshit.exe Portfolio`),j=encodeURIComponent(`Operator Name: ${c}
+import{r as o,j as e}from"./vendor-react-CvfwqxSD.js";import{S as t}from"./modal-dossier-PLUGMsP4.js";import"./vendor-J70bcrK3.js";function y({onClose:i}){const[a,l]=o.useState({name:"",email:"",message:""}),[h,r]=o.useState(!1),[p,n]=o.useState(!1),x=s=>{s.preventDefault();const c=(a.name||"").trim(),m=(a.email||"").trim(),d=(a.message||"").trim();if(!c||!m||!d)return;t.playSuccess(),r(!0);const u=encodeURIComponent(`Transmission from ${c} via Harshit.exe Portfolio`),j=encodeURIComponent(`Operator Name: ${c}
 Return Email: ${m}
 
 Transmission Payload:
