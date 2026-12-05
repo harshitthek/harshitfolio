@@ -1,10 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { projectsData } from '../data/projectsData';
 
 describe('Projects Data Matrix Integrity', () => {
   it('should export an array of flagship universe projects', () => {
     expect(Array.isArray(projectsData)).toBe(true);
-    expect(projectsData.length).toBeGreaterThanOrEqual(10);
+    expect(projectsData.length).toBeGreaterThanOrEqual(25);
+  });
+
+  it('should map every non-null project image to existing JPG and WebP files', () => {
+    projectsData.forEach((project) => {
+      if (!project.img) return;
+      const cleanRel = project.img.replace(/^\/+/, '');
+      const jpgPath = path.resolve(process.cwd(), 'public', cleanRel);
+      const webpPath = jpgPath.replace(/\.jpg$/, '.webp');
+      expect(fs.existsSync(jpgPath), `Missing JPG asset: ${jpgPath}`).toBe(true);
+      expect(fs.existsSync(webpPath), `Missing WebP asset: ${webpPath}`).toBe(true);
+    });
   });
 
   it('should have unique IDs for all projects', () => {

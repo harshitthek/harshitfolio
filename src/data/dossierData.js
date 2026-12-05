@@ -19,7 +19,7 @@ export const dossierData = {
   stats: [
     { value: '600+', label: 'AI MODEL TRAINING RUNS', highlight: true },
     { value: '97.4%', label: 'RANDOMFOREST/CATBOOST R²', highlight: true },
-    { value: '15+', label: 'PRODUCTION FULL-STACK APPS', highlight: false },
+    { value: '26+', label: 'PRODUCTION & RESEARCH SYSTEMS', highlight: false },
     { value: '1,000+', label: 'OPEN-SOURCE COMMITS', highlight: false }
   ],
 
@@ -32,9 +32,9 @@ export const dossierData = {
       description:
         'Architecting autonomous AI agent benchmark platforms, localized LLM pipelines, and high-throughput microservices.',
       highlights: [
-        'Built Resilient AI: Automated benchmark suite evaluating LLM hallucinations, prompt drift, and adversarial perturbations.',
-        'Engineered OraClaim: Multi-worker phase-locked automation engine securing cloud compute nodes with AIMD backoff.',
-        'Developed Yggdrasil & AutoValuate: Deployed CatBoost/XGBoost stacking ensembles and AES-256-GCM Fastify services.'
+        'Engineered SecureMailScope, Neural Text-to-SQL (Qwen2.5-Coder 1.5B, 233 tests), CodeBrain QA Agents, and Bug Whisper (PyPI).',
+        'Built Paint-Code-RL (GRPO visual RL), FocusGate (32 MiB Go router), and HolyHand (.NET 8 Windows Dynamic Island AI).',
+        'Developed Resilient AI (59 tests), OraClaim (OCI SDK daemon), and AutoValuate AI (97.4% R² CatBoost/XGBoost suite).'
       ]
     },
     {
@@ -93,13 +93,16 @@ export const dossierData = {
         'Python 3.12',
         'Node.js',
         'Docker',
+        'Go',
+        'C# / .NET 8',
+        'Django 6',
         'OCI SDK / Cloud Systems',
         'Asyncio / Distributed Daemons',
         'PostgreSQL',
         'Async SQLite',
         'Linux/Bash',
         'RESTful APIs',
-        'WebSocket'
+        'SSE & WebSockets'
       ]
     },
     {

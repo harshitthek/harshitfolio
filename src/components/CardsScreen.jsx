@@ -26,8 +26,8 @@ function PortCard({ card, onLaunch, onQuickIntel }) {
       }}
       onMouseEnter={() => SoundFX.playHover()}
     >
-      <div className={`card-img ${imgLoaded || imgError ? 'img-loaded' : ''}`}>
-        {!imgLoaded && !imgError && (
+      <div className={`card-img ${imgLoaded || imgError || !card.img ? 'img-loaded' : ''}`}>
+        {!imgLoaded && !imgError && card.img && (
           <div
             className="cyber-skeleton cyan"
             style={{
@@ -38,7 +38,7 @@ function PortCard({ card, onLaunch, onQuickIntel }) {
             }}
           />
         )}
-        {!imgError ? (
+        {!imgError && card.img ? (
           <picture>
             <source srcSet={card.img.replace(/\.jpg$/, '.webp')} type="image/webp" />
             <img
@@ -55,8 +55,8 @@ function PortCard({ card, onLaunch, onQuickIntel }) {
         ) : (
           <div className="card-img-fallback">
             <span className="fallback-glyph">{card.blueprintIcon || '⚡'}</span>
-            <span className="fallback-badge">{card.badge}</span>
-            <span className="fallback-sub">NEURAL BLUEPRINT ACQUIRED</span>
+            <span className="fallback-badge">{card.num}</span>
+            <span className="fallback-sub">{card.tags.slice(0, 3).join(' · ')}</span>
           </div>
         )}
         <div className="card-img-overlay"></div>

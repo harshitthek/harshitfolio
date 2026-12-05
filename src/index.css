@@ -3000,22 +3000,33 @@ body::before {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
-  background: #0c0c0c;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+  background-color: #090c0b;
+  background-image:
+    radial-gradient(circle at 50% 35%, rgba(0, 255, 136, 0.1) 0%, transparent 65%),
+    linear-gradient(rgba(0, 255, 136, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 136, 0.05) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    24px 24px,
+    24px 24px;
   z-index: 2;
 }
 .fallback-glyph {
-  font-size: 2.2rem;
+  font-size: 2.3rem;
+  line-height: 1;
 }
 .fallback-badge {
   font-family: "Bebas Neue", sans-serif;
-  font-size: 1.8rem;
+  font-size: 1.45rem;
   letter-spacing: 3px;
   color: var(--g);
 }
 .fallback-sub {
-  font-size: 9px;
-  letter-spacing: 3px;
+  font-size: 10px;
+  letter-spacing: 2px;
   color: var(--dim);
 }
 
